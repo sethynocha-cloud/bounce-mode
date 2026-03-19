@@ -1,0 +1,30 @@
+{
+    "geode": "5.3.0",
+    "gd": {
+        "win": "2.2081",
+        "mac": "2.2081",
+        "android": "2.2081"
+    },
+    "id": "seth.bouncemode",
+    "name": "Bounce Mode",
+    "version": "v1.0.0",
+    "developer": "Seth",
+    "description": "A custom gamemode where clicking flips gravity and landing on the ground makes you bounce back up.",
+    "tags": ["gameplay", "enhancement"],
+    "settings": {
+        "bounce-strength": {
+            "type": "float",
+            "default": 0.6,
+            "min": 0.1,
+            "max": 1.5,
+            "name": "Bounce Strength",
+            "description": "How strong the bounce is (multiplier of impact velocity)."
+        },
+        "enabled": {
+            "type": "bool",
+            "default": true,
+            "name": "Enabled",
+            "description": "Enable or disable bounce mode."
+        }
+    }
+}
